@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Musti ❤️</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="welcomeScreen">
+  <div class="welcome-card">
+    <div class="welcome-heart">❤️</div>
+    <p class="welcome-small">A SPECIAL SURPRISE FOR</p>
+    <h1>Musti</h1>
+    <p class="welcome-message">Someone who means everything to me has a little surprise waiting... 🥹❤️</p>
+    <button class="view-button" onclick="viewSurprise()">View Surprise 💌</button>
+  </div>
+</div>
+<div id="birthdayContent" class="hidden-content">
+<div id="hearts"></div>
+<audio id="birthdayMusic" loop><source src="music/birthday.mp3" type="audio/mpeg"></audio>
+<button class="music-button" onclick="toggleMusic()">🎵 <span id="musicText">Play Music</span></button>
+
+<nav><div class="logo">Wesley ❤️ Musti</div>
+<ul><li><a href="#home">Home</a></li><li><a href="#letter">Letter</a></li><li><a href="#memories">Memories</a></li><li><a href="#surprise">Surprise</a></li></ul></nav>
+
+<section id="home" class="hero"><div class="hero-content">
+<p class="welcome">A LITTLE SURPRISE FOR YOU</p>
+<h1>Happy Birthday <span>Musti ❤️</span></h1>
+<p class="hero-text">To my babe, my favourite person, and the beautiful soul who makes my world warmer.</p>
+<div class="birthday-date">28 • 08 • 2026 🎂</div>
+<button onclick="openLetter()">Open Your Surprise 💌</button>
+</div></section>
+
+<section class="countdown-section">
+<p class="section-label">YOUR SPECIAL DAY</p><h2 id="countdownTitle">Counting Down To You 🎂</h2>
+<p class="countdown-text">Every second brings us closer to celebrating you.</p>
+<div class="countdown">
+<div class="time-box"><span id="days">00</span><small>Days</small></div>
+<div class="time-box"><span id="hours">00</span><small>Hours</small></div>
+<div class="time-box"><span id="minutes">00</span><small>Minutes</small></div>
+<div class="time-box"><span id="seconds">00</span><small>Seconds</small></div>
+</div></section>
+
+<section id="letter" class="letter-section"><div class="container">
+<p class="section-label">FROM MY HEART</p><h2>For My Babe ❤️</h2>
+<div class="letter">
+<p class="dear">My Musti,</p>
+<p>Happy birthday to the woman who means so much to me. ❤️</p>
+<p>You are warm-hearted, understanding, caring and beautiful in ways that are difficult to put into words.</p>
+<p>I love the way you care, the way you understand me, the little moments we share and simply having you in my life.</p>
+<p>You have become someone very special to me. Someone I can laugh with, talk to, share memories with and simply be myself around.</p>
+<p>On your birthday, I want you to know that you deserve happiness, peace, success and every beautiful thing life has to offer.</p>
+<p>I hope this new chapter brings you closer to your dreams and gives you countless reasons to smile.</p>
+<p>Thank you for being you, babe. Thank you for your warm heart, your understanding and your care.</p>
+<p>Happy birthday, Musti. 🥹❤️</p>
+<div class="signature">Forever grateful for you,<br><br><strong>Wesley ❤️</strong></div>
+</div></div></section>
+
+<section class="reasons-section"><div class="container">
+<p class="section-label">THERE'S SO MUCH TO LOVE</p><h2>Why You're Special To Me ❤️</h2>
+<div class="reasons">
+<div class="reason-card"><div class="icon">❤️</div><h3>Your Heart</h3><p>Your warm and caring heart is one of the things I treasure most about you.</p></div>
+<div class="reason-card"><div class="icon">🤍</div><h3>Your Understanding</h3><p>You have a beautiful way of understanding me and making things feel easier.</p></div>
+<div class="reason-card"><div class="icon">🥰</div><h3>Your Care</h3><p>The little ways you care mean more to me than you probably realize.</p></div>
+<div class="reason-card"><div class="icon">✨</div><h3>Everything</h3><p>Honestly Musti... it's everything about you.</p></div>
+</div></div></section>
+
+<section id="memories" class="memories-section"><div class="container">
+<p class="section-label">OUR LITTLE WORLD</p><h2>Our Memories 📸</h2>
+<p class="memory-text">Some moments become special simply because we shared them together.</p>
+<div class="gallery">
+<div class="photo" onclick="openImage(this)"><img src="images/musti.jpg" alt="Musti"></div>
+<div class="photo" onclick="openImage(this)"><img src="images/us.jpg" alt="Wesley and Musti"></div>
+</div></div></section>
+
+<div id="imageModal" class="image-modal" onclick="closeImage()"><span class="close">×</span><img id="expandedImage" alt="Expanded memory"></div>
+
+<section class="video-section"><div class="container">
+<p class="section-label">MEMORIES IN MOTION</p><h2>Moments I'll Always Remember 🎥</h2>
+<div class="videos">
+<video controls><source src="videos/memory1.mp4" type="video/mp4">Your browser does not support video.</video>
+<video controls><source src="videos/memory2.mp4" type="video/mp4">Your browser does not support video.</video>
+<video controls><source src="videos/memory3.mp4" type="video/mp4">Your browser does not support video.</video>
+<video controls><source src="videos/memory4.mp4" type="video/mp4">Your browser does not support video.</video>
+</div></div></section>
+
+<section id="surprise" class="surprise-section"><div class="container">
+<p class="section-label">ONE LAST THING...</p><h2>I Have A Surprise For You 🎁</h2>
+<button onclick="showSurprise()">Open Your Surprise ❤️</button>
+<div id="surpriseMessage" class="hidden-message">
+<div class="heart-big">❤️</div><h3>Musti...</h3>
+<p>If I could give you one thing today, it would be the ability to see yourself through my eyes.</p>
+<p>Then you would understand just how beautiful, special and important you are to me.</p>
+<p>Thank you for being part of my life.</p><h3>Happy Birthday, Babe ❤️</h3><p>I love you.</p><div class="final-name">— Wesley ❤️</div>
+</div></div></section>
+
+<section class="final-section"><div class="final-content">
+<div class="big-heart">❤️</div><h2>Happy Birthday Musti</h2>
+<p>May your smile always be as beautiful as the person behind it.</p><h3>I love you, babe. ❤️</h3><p class="final-date">28 • 08 • 2026</p>
+</div></section>
+
+<footer><h3>Wesley ❤️ Musti</h3><p>Made with love.</p><p>28 August 2026</p></footer>
+<script src="js/script.js"></script>
+</div>
+</body></html>
